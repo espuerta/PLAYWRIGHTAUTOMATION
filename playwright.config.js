@@ -13,10 +13,10 @@ import { defineConfig, devices } from '@playwright/test';
 //CODE below is a Javascript object
 //config is a variable holding all the information required to run the tests right
 const config = ({
-  testDir: './tests', //this line of code here is responsible for what test case to run
+  testDir: './Assignment', //this line of code here is responsible for what test case to run
   
   // current timeout is 30 seconds, if you want to override it, write the code below
-  timeout: 30 * 1000, // This time out applicable to every step
+  timeout: 40 * 1000, // This time out applicable to every step
 
   expect : { // this timeout is exclusively assertions validation
       timeout: 5000,
